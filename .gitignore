@@ -1,0 +1,38 @@
+# ─── NanoDB .gitignore ────────────────────────────────────────────────────────
+
+# Compiled binaries
+nanodb
+test_runner
+nanodb.exe
+test_runner.exe
+*.o
+*.obj
+
+# CMake build directory
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile.cmake
+
+# Raw TPC-H datasets (not committed per spec)
+data/*.dat
+data/*.meta
+data/catalog.txt
+
+# Execution logs (generated at runtime)
+nanodb_execution.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
